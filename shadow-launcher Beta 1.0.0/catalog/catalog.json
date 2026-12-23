@@ -1,0 +1,252 @@
+{
+  "mods": {
+    "sodium": {
+      "tier": "core",
+      "why": "Motor de renderizado: más FPS"
+    },
+    "embeddium": {
+      "tier": "core",
+      "why": "Renderizado optimizado para Forge/NeoForge antiguos"
+    },
+    "lithium": {
+      "tier": "core",
+      "why": "Optimiza la lógica del juego"
+    },
+    "canary": {
+      "tier": "core",
+      "why": "Port no oficial de Lithium para Forge"
+    },
+    "ferrite-core": {
+      "tier": "core",
+      "why": "Reduce el consumo de RAM"
+    },
+    "immediatelyfast": {
+      "tier": "core",
+      "why": "Acelera HUD, texto y entidades"
+    },
+    "entityculling": {
+      "tier": "core",
+      "why": "No dibuja entidades ocultas"
+    },
+    "modernfix": {
+      "tier": "core",
+      "why": "Arranque más rápido y menos memoria"
+    },
+    "krypton": {
+      "tier": "extra",
+      "why": "Optimiza la red en multijugador"
+    },
+    "c2me-fabric": {
+      "tier": "extra",
+      "why": "Carga de chunks en paralelo (experimental)"
+    },
+    "moreculling": {
+      "tier": "extra",
+      "why": "Descarta más caras no visibles"
+    },
+    "dynamic-fps": {
+      "tier": "lowend",
+      "why": "Baja el consumo con el juego en segundo plano"
+    }
+  },
+  "conflicts": [
+    [
+      "sodium",
+      "embeddium",
+      "rubidium",
+      "optifine",
+      "optifabric"
+    ],
+    [
+      "lithium",
+      "canary",
+      "radium"
+    ]
+  ],
+  "families": [
+    {
+      "name": "26.x",
+      "match": [
+        "26."
+      ],
+      "loaders": {
+        "fabric": [
+          "sodium",
+          "lithium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "krypton",
+          "moreculling",
+          "c2me-fabric",
+          "dynamic-fps"
+        ],
+        "neoforge": [
+          "sodium",
+          "lithium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "dynamic-fps"
+        ],
+        "forge": [
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "dynamic-fps"
+        ]
+      }
+    },
+    {
+      "name": "1.21.x",
+      "match": [
+        "1.21"
+      ],
+      "loaders": {
+        "fabric": [
+          "sodium",
+          "lithium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "krypton",
+          "moreculling",
+          "c2me-fabric",
+          "dynamic-fps"
+        ],
+        "neoforge": [
+          "sodium",
+          "lithium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "dynamic-fps"
+        ],
+        "forge": [
+          "embeddium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "dynamic-fps"
+        ]
+      }
+    },
+    {
+      "name": "1.20.x",
+      "match": [
+        "1.20"
+      ],
+      "loaders": {
+        "fabric": [
+          "sodium",
+          "lithium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "krypton",
+          "moreculling",
+          "c2me-fabric",
+          "dynamic-fps"
+        ],
+        "neoforge": [
+          "embeddium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "dynamic-fps"
+        ],
+        "forge": [
+          "embeddium",
+          "canary",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "dynamic-fps"
+        ]
+      }
+    },
+    {
+      "name": "1.19.x",
+      "match": [
+        "1.19"
+      ],
+      "loaders": {
+        "fabric": [
+          "sodium",
+          "lithium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "krypton",
+          "dynamic-fps"
+        ],
+        "forge": [
+          "embeddium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "dynamic-fps"
+        ]
+      }
+    },
+    {
+      "name": "1.18.x",
+      "match": [
+        "1.18"
+      ],
+      "loaders": {
+        "fabric": [
+          "sodium",
+          "lithium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "krypton",
+          "dynamic-fps"
+        ],
+        "forge": [
+          "embeddium",
+          "ferrite-core",
+          "immediatelyfast",
+          "entityculling",
+          "modernfix",
+          "dynamic-fps"
+        ]
+      }
+    },
+    {
+      "name": "1.16.5",
+      "match": [
+        "1.16.5"
+      ],
+      "loaders": {
+        "fabric": [
+          "sodium",
+          "lithium",
+          "ferrite-core",
+          "entityculling",
+          "krypton",
+          "dynamic-fps"
+        ],
+        "forge": [
+          "embeddium",
+          "ferrite-core",
+          "entityculling",
+          "modernfix"
+        ]
+      }
+    }
+  ]
+}

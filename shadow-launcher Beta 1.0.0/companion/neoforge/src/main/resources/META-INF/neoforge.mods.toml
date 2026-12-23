@@ -1,0 +1,15 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "shadowcompanion"
+version = "0.1.0"
+displayName = "Shadow Companion"
+description = "Menú rápido de Shadow Launcher."
+
+[[dependencies.shadowcompanion]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.4,26.5)"
+side = "CLIENT"
