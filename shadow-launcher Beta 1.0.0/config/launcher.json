@@ -1,0 +1,14 @@
+{
+  "minecraftVersion": "",
+  "loader": "fabric",
+  "preset": "balanced",
+  "ramMB": 0,
+  "overlayKey": "RSHIFT",
+  "gc": "auto",
+  "javaPath": "",
+  "microsoftClientId": "",
+  "curseforgeApiKey": "",
+  "autoInstallOptimization": true,
+  "gameWidth": 1280,
+  "gameHeight": 720
+}
