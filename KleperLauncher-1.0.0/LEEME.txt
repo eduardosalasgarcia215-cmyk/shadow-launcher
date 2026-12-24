@@ -1,0 +1,16 @@
+KLEPER LAUNCHER 1.0.0
+
+Instalación
+1. Extrae TODO el zip en una carpeta donde puedas escribir (por ejemplo Escritorio o Documentos).
+   No lo pongas en "Archivos de programa" ni lo abras desde dentro del zip.
+2. Abre KleperLauncher.exe. Necesitas internet la primera vez (descarga Minecraft, Java y mods).
+3. Si pide "Microsoft Edge WebView2 Runtime", instálalo desde microsoft.com.
+   Si Windows SmartScreen avisa (el programa no está firmado): "Más información" > "Ejecutar de todas formas".
+
+Primera vez
+- Queda seleccionada la versión más nueva de Minecraft con Fabric.
+- Crea tu cuenta con el botón que está debajo del personaje.
+- Algunos mods (como el menú AxolotlClient) tardan en salir para versiones nuevas. Para PvP usa 1.21.1.
+
+Actualizar desde tu carpeta anterior
+- Copia solo KleperLauncher.exe en tu carpeta antigua. No reemplaces "config" ni borres "instances" o "data".

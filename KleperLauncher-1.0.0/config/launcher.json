@@ -1,0 +1,16 @@
+{
+  "minecraftVersion": "",
+  "loader": "fabric",
+  "preset": "balanced",
+  "ramMB": 0,
+  "overlayKey": "RSHIFT",
+  "gc": "auto",
+  "javaPath": "",
+  "microsoftClientId": "17fefa4a-40bf-4230-a5f2-70171786bd3e",
+  "curseforgeApiKey": "",
+  "autoInstallOptimization": true,
+  "gameWidth": 1280,
+  "gameHeight": 720,
+  "menuColor": "morado",
+  "theme": "morado"
+}
